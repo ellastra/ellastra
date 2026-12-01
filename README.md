@@ -1,6 +1,7 @@
 ## Hyunsuh Cho 조현서
-- ✨ Per astra, ad astra!
+- ✨ Per apera, ad astra
 - Sociology & Computer Science @ Yonsei University
+- Computational Social Science
 <!--
 **ellastra/ellastra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

@@ -1,5 +1,5 @@
 ## Hyunsuh Cho 조현서
-- ✨ Per apera, ad astra
+- ✨ Per aspera, ad astra
 - Sociology & Computer Science @ Yonsei University
 - Computational Social Science
 <!--
